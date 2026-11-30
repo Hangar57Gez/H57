@@ -10,104 +10,104 @@
     <link></link>
     <description>Current conditions, and daily, monthly, and yearly summaries</description>
     <language>"en"</language>
-    <pubDate>Mon, 30 Nov 2026 13:15:00 -03</pubDate>
+    <pubDate>Mon, 30 Nov 2026 13:35:00 -03</pubDate>
 
-    <lastBuildDate>Mon, 30 Nov 2026 13:15:00 -03</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:35:00 -03</lastBuildDate>
     <docs>http://blogs.law.harvard.edu/tech/rss</docs>
     <generator>weewx 5.2.0</generator>
     <ttl>5.0 minutes</ttl>
 
     <item>
-      <title>Weather Conditions at 11/30/2026 01:15:00 PM</title>
+      <title>Weather Conditions at 11/30/2026 01:35:00 PM</title>
       <link></link>
       <description>
-        Outside Temperature: 35.6&#176;C;
-        Inside Temperature: 32.6&#176;C;
-        Barometer: 1011.3 mbar;
-        Wind: 5 knots from 131&#176;;
+        Outside Temperature: 35.7&#176;C;
+        Inside Temperature: 33.3&#176;C;
+        Barometer: 1010.9 mbar;
+        Wind: 5 knots from 040&#176;;
         Rain: 0.0 mm;
         Rain Rate: 0.0 mm/h;
-        Wind Chill: 35.6&#176;C;
-        Heat Index: 35.7&#176;C;
-        Dew Point: 15.5&#176;C;
+        Wind Chill: 35.7&#176;C;
+        Heat Index: 35.8&#176;C;
+        Dew Point: 15.6&#176;C;
         Outside Humidity: 30%;
-        Inside Humidity: 42%;
+        Inside Humidity: 41%;
       </description>
-      <pubDate>Mon, 30 Nov 2026 13:15:00 -03</pubDate>
+      <pubDate>Mon, 30 Nov 2026 13:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
       <p>
-      Time: 11/30/2026 01:15:00 PM<br/>
-        Outside Temperature: 35.6&#176;C<br/>
-        Inside Temperature: 32.6&#176;C<br/>
-        Barometer: 1011.3 mbar<br/>
-        Wind: 5 knots from 131&#176;;
+      Time: 11/30/2026 01:35:00 PM<br/>
+        Outside Temperature: 35.7&#176;C<br/>
+        Inside Temperature: 33.3&#176;C<br/>
+        Barometer: 1010.9 mbar<br/>
+        Wind: 5 knots from 040&#176;;
         Rain: 0.0 mm<br/>
         Rain Rate: 0.0 mm/h<br/>
-        Wind Chill: 35.6&#176;C<br/>
-        Heat Index: 35.7&#176;C<br/>
-        Dew Point: 15.5&#176;C<br/>
+        Wind Chill: 35.7&#176;C<br/>
+        Heat Index: 35.8&#176;C<br/>
+        Dew Point: 15.6&#176;C<br/>
         Outside Humidity: 30%<br/>
-        Inside Humidity: 42%<br/>
+        Inside Humidity: 41%<br/>
       </p>
       ]]></content:encoded>
     </item>
 
     <item>
-      <title>Daily summary as of 11/30/2026 01:15:00 PM</title>
+      <title>Daily summary as of 11/30/2026 01:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 15.9&#176;C at 02:55:07 AM;
-        Max Outside Temperature: 35.9&#176;C at 12:19:22 PM;
+        Max Outside Temperature: 37.0&#176;C at 01:25:15 PM;
         Min Inside Temperature: 22.0&#176;C at 05:22:31 AM;
-        Max Inside Temperature: 32.6&#176;C at 01:11:49 PM;
-        Min Barometer: 1011.2 mbar at 01:11:49 PM;
+        Max Inside Temperature: 33.3&#176;C at 01:30:02 PM;
+        Min Barometer: 1010.7 mbar at 01:34:31 PM;
         Max Barometer: 1015.6 mbar at 06:50:03 AM;
         Max Wind: 12 knots from 107&#176; at 08:14:03 AM;
         Rain: 0.0 mm;
         Max Rain Rate: 0.0 mm/h;
         Min Wind Chill: 15.9&#176;C at 02:55:07 AM;
-        Max Wind Chill: 35.9&#176;C at 12:19:22 PM;
+        Max Wind Chill: 37.0&#176;C at 01:25:15 PM;
         Min Heat Index: 15.7&#176;C at 02:55:07 AM;
-        Max Heat Index: 36.0&#176;C at 12:19:22 PM;
+        Max Heat Index: 37.9&#176;C at 01:27:22 PM;
         Min Dew Point: 13.0&#176;C at 01:54:52 AM;
         Max Dew Point: 18.7&#176;C at 08:46:52 AM;
         Min Outside Humidity: 28% at 11:53:30 AM;
         Max Outside Humidity: 87% at 03:00:11 AM;
-        Min Inside Humidity: 42% at 12:50:49 PM;
+        Min Inside Humidity: 41% at 01:20:32 PM;
         Max Inside Humidity: 60% at 08:22:03 AM;
       </description>
-      <pubDate>Mon, 30 Nov 2026 13:15:00 -03</pubDate>
+      <pubDate>Mon, 30 Nov 2026 13:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
       <p>
       Daily summary as of 30 Nov 2026<br/>
         Min Outside Temperature: 15.9&#176;C at 02:55:07 AM<br/>
-        Max Outside Temperature: 35.9&#176;C at 12:19:22 PM<br/>
+        Max Outside Temperature: 37.0&#176;C at 01:25:15 PM<br/>
         Min Inside Temperature: 22.0&#176;C at 05:22:31 AM<br/>
-        Max Inside Temperature: 32.6&#176;C at 01:11:49 PM<br/>
-        Min Barometer: 1011.2 mbar at 01:11:49 PM<br/>
+        Max Inside Temperature: 33.3&#176;C at 01:30:02 PM<br/>
+        Min Barometer: 1010.7 mbar at 01:34:31 PM<br/>
         Max Barometer: 1015.6 mbar at 06:50:03 AM<br/>
         Max Wind: 12 knots from 107&#176; at 08:14:03 AM<br/>
         Rain: 0.0 mm<br/>
         Max Rain Rate: 0.0 mm/h<br/>
         Min Wind Chill: 15.9&#176;C at 02:55:07 AM<br/>
-        Max Wind Chill: 35.9&#176;C at 12:19:22 PM<br/>
+        Max Wind Chill: 37.0&#176;C at 01:25:15 PM<br/>
         Min Heat Index: 15.7&#176;C at 02:55:07 AM<br/>
-        Max Heat Index: 36.0&#176;C at 12:19:22 PM<br/>
+        Max Heat Index: 37.9&#176;C at 01:27:22 PM<br/>
         Min Dew Point: 13.0&#176;C at 01:54:52 AM<br/>
         Max Dew Point: 18.7&#176;C at 08:46:52 AM<br/>
         Min Outside Humidity: 28% at 11:53:30 AM<br/>
         Max Outside Humidity: 87% at 03:00:11 AM<br/>
-        Min Inside Humidity: 42% at 12:50:49 PM<br/>
+        Min Inside Humidity: 41% at 01:20:32 PM<br/>
         Max Inside Humidity: 60% at 08:22:03 AM<br/>
       </p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>Monthly summary as of 11/30/2026 01:15:00 PM</title>
+      <title>Monthly summary as of 11/30/2026 01:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 2.9&#176;C at 11/08/2026 06:05:00 AM;
@@ -122,7 +122,7 @@
         Min Wind Chill: 2.9&#176;C at 11/08/2026 06:05:00 AM;
         Max Wind Chill: 37.1&#176;C at 11/28/2026 02:59:58 PM;
         Min Heat Index: 2.9&#176;C at 11/08/2026 06:05:00 AM;
-        Max Heat Index: 36.8&#176;C at 11/12/2026 03:03:31 PM;
+        Max Heat Index: 37.9&#176;C at 11/30/2026 01:27:22 PM;
         Min Dew Point: 2.3&#176;C at 11/08/2026 05:56:01 AM;
         Max Dew Point: 20.7&#176;C at 11/16/2026 10:50:05 AM;
         Min Outside Humidity: 23% at 11/25/2026 01:43:32 PM;
@@ -130,7 +130,7 @@
         Min Inside Humidity: 31% at 11/28/2026 02:55:58 PM;
         Max Inside Humidity: 84% at 11/02/2026 03:33:32 AM;
       </description>
-      <pubDate>Mon, 30 Nov 2026 13:15:00 -03</pubDate>
+      <pubDate>Mon, 30 Nov 2026 13:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -148,7 +148,7 @@
         Min Wind Chill: 2.9&#176;C at 11/08/2026 06:05:00 AM<br/>
         Max Wind Chill: 37.1&#176;C at 11/28/2026 02:59:58 PM<br/>
         Min Heat Index: 2.9&#176;C at 11/08/2026 06:05:00 AM<br/>
-        Max Heat Index: 36.8&#176;C at 11/12/2026 03:03:31 PM<br/>
+        Max Heat Index: 37.9&#176;C at 11/30/2026 01:27:22 PM<br/>
         Min Dew Point: 2.3&#176;C at 11/08/2026 05:56:01 AM<br/>
         Max Dew Point: 20.7&#176;C at 11/16/2026 10:50:05 AM<br/>
         Min Outside Humidity: 23% at 11/25/2026 01:43:32 PM<br/>
@@ -159,7 +159,7 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Yearly summary as of 11/30/2026 01:15:00 PM</title>
+      <title>Yearly summary as of 11/30/2026 01:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: -5.0&#176;C at 07/03/2026 07:36:55 AM;
@@ -182,7 +182,7 @@
         Min Inside Humidity: 23% at 02/11/2026 04:46:15 PM;
         Max Inside Humidity: 91% at 07/31/2026 08:36:30 PM;
       </description>
-      <pubDate>Mon, 30 Nov 2026 13:15:00 -03</pubDate>
+      <pubDate>Mon, 30 Nov 2026 13:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
