@@ -5,7 +5,7 @@ NAME: Hangar 57 - GEZ
 ELEV: 17 meters    LAT: 34-40.95 S    LONG: 059-01.99 W
 
 
-                   TEMPERATURE (°C), RAIN (mm), WIND SPEED (knots)
+                   TEMPERATURE (C), RAIN (mm), WIND SPEED (knots)
 
                                          HEAT   COOL         AVG
       MEAN                               DEG    DEG          WIND                   DOM
@@ -19,7 +19,7 @@ DAY   TEMP   HIGH   TIME    LOW   TIME   DAYS   DAYS   RAIN  SPEED   HIGH   TIME
  06   24.0   32.5  15:07   17.5  05:52    0.0    5.7    0.6    3.6   19.8  14:00     28
  07   25.4   33.5  13:37   18.5  05:34    0.0    7.0    0.0    4.2   16.9  14:51    166
  08   22.8   31.5  15:25   17.7  07:05    0.0    4.5    0.0    2.9   16.9  06:16    104
- 09   20.5   29.1  11:44   16.4  02:40    0.0    2.1    0.0    2.2   11.9  07:52     95
+ 09   21.0   30.5  11:48   16.4  02:40    0.0    2.6    0.0    2.3   11.9  07:52     94
  10
  11
  12
@@ -43,5 +43,4 @@ DAY   TEMP   HIGH   TIME    LOW   TIME   DAYS   DAYS   RAIN  SPEED   HIGH   TIME
  30
  31
 ---------------------------------------------------------------------------------------
-      21.5   33.5     07    3.9     03    2.1   29.8    6.4    3.4   25.9     02    226
-    
+      21.5   33.5     07    3.9     03    2.1   30.3    6.4    3.4   25.9     02    224
