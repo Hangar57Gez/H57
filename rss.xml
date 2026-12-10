@@ -10,52 +10,52 @@
     <link></link>
     <description>Current conditions, and daily, monthly, and yearly summaries</description>
     <language>"en"</language>
-    <pubDate>Thu, 10 Dec 2026 02:15:00 -03</pubDate>
+    <pubDate>Thu, 10 Dec 2026 02:35:00 -03</pubDate>
 
-    <lastBuildDate>Thu, 10 Dec 2026 02:15:00 -03</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:35:00 -03</lastBuildDate>
     <docs>http://blogs.law.harvard.edu/tech/rss</docs>
     <generator>weewx 5.2.0</generator>
     <ttl>5.0 minutes</ttl>
 
     <item>
-      <title>Weather Conditions at 12/10/2026 02:15:00 AM</title>
+      <title>Weather Conditions at 12/10/2026 02:35:00 AM</title>
       <link></link>
       <description>
         Outside Temperature: 16.3&#176;C;
         Inside Temperature: 19.1&#176;C;
-        Barometer: 998.8 mbar;
-        Wind: 14 knots from 254&#176;;
+        Barometer: 998.6 mbar;
+        Wind: 10 knots from 258&#176;;
         Rain: 0.0 mm;
         Rain Rate: 0.0 mm/h;
         Wind Chill: 16.3&#176;C;
         Heat Index: 16.3&#176;C;
-        Dew Point: 14.8&#176;C;
-        Outside Humidity: 91%;
-        Inside Humidity: 75%;
+        Dew Point: 14.7&#176;C;
+        Outside Humidity: 90%;
+        Inside Humidity: 74%;
       </description>
-      <pubDate>Thu, 10 Dec 2026 02:15:00 -03</pubDate>
+      <pubDate>Thu, 10 Dec 2026 02:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
       <p>
-      Time: 12/10/2026 02:15:00 AM<br/>
+      Time: 12/10/2026 02:35:00 AM<br/>
         Outside Temperature: 16.3&#176;C<br/>
         Inside Temperature: 19.1&#176;C<br/>
-        Barometer: 998.8 mbar<br/>
-        Wind: 14 knots from 254&#176;;
+        Barometer: 998.6 mbar<br/>
+        Wind: 10 knots from 258&#176;;
         Rain: 0.0 mm<br/>
         Rain Rate: 0.0 mm/h<br/>
         Wind Chill: 16.3&#176;C<br/>
         Heat Index: 16.3&#176;C<br/>
-        Dew Point: 14.8&#176;C<br/>
-        Outside Humidity: 91%<br/>
-        Inside Humidity: 75%<br/>
+        Dew Point: 14.7&#176;C<br/>
+        Outside Humidity: 90%<br/>
+        Inside Humidity: 74%<br/>
       </p>
       ]]></content:encoded>
     </item>
 
     <item>
-      <title>Daily summary as of 12/10/2026 02:15:00 AM</title>
+      <title>Daily summary as of 12/10/2026 02:35:00 AM</title>
       <link></link>
       <description>
         Min Outside Temperature: 16.2&#176;C at 01:20:02 AM;
@@ -71,14 +71,14 @@
         Max Wind Chill: 17.5&#176;C at 12:00:02 AM;
         Min Heat Index: 16.3&#176;C at 01:32:32 AM;
         Max Heat Index: 17.8&#176;C at 12:00:02 AM;
-        Min Dew Point: 14.8&#176;C at 02:10:00 AM;
+        Min Dew Point: 14.6&#176;C at 02:23:30 AM;
         Max Dew Point: 16.5&#176;C at 12:00:02 AM;
-        Min Outside Humidity: 91% at 02:03:14 AM;
+        Min Outside Humidity: 90% at 02:23:30 AM;
         Max Outside Humidity: 94% at 12:00:02 AM;
-        Min Inside Humidity: 75% at 12:00:02 AM;
+        Min Inside Humidity: 74% at 02:22:32 AM;
         Max Inside Humidity: 77% at 12:26:47 AM;
       </description>
-      <pubDate>Thu, 10 Dec 2026 02:15:00 -03</pubDate>
+      <pubDate>Thu, 10 Dec 2026 02:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -97,17 +97,17 @@
         Max Wind Chill: 17.5&#176;C at 12:00:02 AM<br/>
         Min Heat Index: 16.3&#176;C at 01:32:32 AM<br/>
         Max Heat Index: 17.8&#176;C at 12:00:02 AM<br/>
-        Min Dew Point: 14.8&#176;C at 02:10:00 AM<br/>
+        Min Dew Point: 14.6&#176;C at 02:23:30 AM<br/>
         Max Dew Point: 16.5&#176;C at 12:00:02 AM<br/>
-        Min Outside Humidity: 91% at 02:03:14 AM<br/>
+        Min Outside Humidity: 90% at 02:23:30 AM<br/>
         Max Outside Humidity: 94% at 12:00:02 AM<br/>
-        Min Inside Humidity: 75% at 12:00:02 AM<br/>
+        Min Inside Humidity: 74% at 02:22:32 AM<br/>
         Max Inside Humidity: 77% at 12:26:47 AM<br/>
       </p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>Monthly summary as of 12/10/2026 02:15:00 AM</title>
+      <title>Monthly summary as of 12/10/2026 02:35:00 AM</title>
       <link></link>
       <description>
         Min Outside Temperature: 3.9&#176;C at 12/03/2026 05:28:31 AM;
@@ -130,7 +130,7 @@
         Min Inside Humidity: 28% at 12/03/2026 02:40:02 PM;
         Max Inside Humidity: 77% at 12/10/2026 12:26:47 AM;
       </description>
-      <pubDate>Thu, 10 Dec 2026 02:15:00 -03</pubDate>
+      <pubDate>Thu, 10 Dec 2026 02:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -159,7 +159,7 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Yearly summary as of 12/10/2026 02:15:00 AM</title>
+      <title>Yearly summary as of 12/10/2026 02:35:00 AM</title>
       <link></link>
       <description>
         Min Outside Temperature: -5.0&#176;C at 07/03/2026 07:36:55 AM;
@@ -182,7 +182,7 @@
         Min Inside Humidity: 23% at 02/11/2026 04:46:15 PM;
         Max Inside Humidity: 91% at 07/31/2026 08:36:30 PM;
       </description>
-      <pubDate>Thu, 10 Dec 2026 02:15:00 -03</pubDate>
+      <pubDate>Thu, 10 Dec 2026 02:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
