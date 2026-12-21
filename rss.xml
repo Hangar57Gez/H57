@@ -10,52 +10,52 @@
     <link></link>
     <description>Current conditions, and daily, monthly, and yearly summaries</description>
     <language>"en"</language>
-    <pubDate>Mon, 21 Dec 2026 20:15:00 -03</pubDate>
+    <pubDate>Mon, 21 Dec 2026 20:35:00 -03</pubDate>
 
-    <lastBuildDate>Mon, 21 Dec 2026 20:15:00 -03</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:35:00 -03</lastBuildDate>
     <docs>http://blogs.law.harvard.edu/tech/rss</docs>
     <generator>weewx 5.2.0</generator>
     <ttl>5.0 minutes</ttl>
 
     <item>
-      <title>Weather Conditions at 12/21/2026 08:15:00 PM</title>
+      <title>Weather Conditions at 12/21/2026 08:35:00 PM</title>
       <link></link>
       <description>
-        Outside Temperature: 25.6&#176;C;
-        Inside Temperature: 28.0&#176;C;
-        Barometer: 1005.3 mbar;
-        Wind: 1 knots from 176&#176;;
-        Rain: 0.0 mm;
-        Rain Rate: 0.4 mm/h;
-        Wind Chill: 25.6&#176;C;
-        Heat Index: 26.5&#176;C;
-        Dew Point: 23.4&#176;C;
-        Outside Humidity: 88%;
-        Inside Humidity: 71%;
+        Outside Temperature: 25.2&#176;C;
+        Inside Temperature: 27.8&#176;C;
+        Barometer: 1005.7 mbar;
+        Wind: 1 knots from 106&#176;;
+        Rain: 0.3 mm;
+        Rain Rate: 4.3 mm/h;
+        Wind Chill: 25.2&#176;C;
+        Heat Index: 26.2&#176;C;
+        Dew Point: 23.5&#176;C;
+        Outside Humidity: 90%;
+        Inside Humidity: 72%;
       </description>
-      <pubDate>Mon, 21 Dec 2026 20:15:00 -03</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
       <p>
-      Time: 12/21/2026 08:15:00 PM<br/>
-        Outside Temperature: 25.6&#176;C<br/>
-        Inside Temperature: 28.0&#176;C<br/>
-        Barometer: 1005.3 mbar<br/>
-        Wind: 1 knots from 176&#176;;
-        Rain: 0.0 mm<br/>
-        Rain Rate: 0.4 mm/h<br/>
-        Wind Chill: 25.6&#176;C<br/>
-        Heat Index: 26.5&#176;C<br/>
-        Dew Point: 23.4&#176;C<br/>
-        Outside Humidity: 88%<br/>
-        Inside Humidity: 71%<br/>
+      Time: 12/21/2026 08:35:00 PM<br/>
+        Outside Temperature: 25.2&#176;C<br/>
+        Inside Temperature: 27.8&#176;C<br/>
+        Barometer: 1005.7 mbar<br/>
+        Wind: 1 knots from 106&#176;;
+        Rain: 0.3 mm<br/>
+        Rain Rate: 4.3 mm/h<br/>
+        Wind Chill: 25.2&#176;C<br/>
+        Heat Index: 26.2&#176;C<br/>
+        Dew Point: 23.5&#176;C<br/>
+        Outside Humidity: 90%<br/>
+        Inside Humidity: 72%<br/>
       </p>
       ]]></content:encoded>
     </item>
 
     <item>
-      <title>Daily summary as of 12/21/2026 08:15:00 PM</title>
+      <title>Daily summary as of 12/21/2026 08:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 22.2&#176;C at 07:54:14 AM;
@@ -65,7 +65,7 @@
         Min Barometer: 1003.8 mbar at 07:39:01 PM;
         Max Barometer: 1011.6 mbar at 07:04:32 AM;
         Max Wind: 16 knots from 262&#176; at 06:30:35 AM;
-        Rain: 12.9 mm;
+        Rain: 14.0 mm;
         Max Rain Rate: 24.6 mm/h;
         Min Wind Chill: 22.2&#176;C at 07:54:14 AM;
         Max Wind Chill: 34.4&#176;C at 04:16:31 PM;
@@ -78,7 +78,7 @@
         Min Inside Humidity: 58% at 12:00:23 AM;
         Max Inside Humidity: 76% at 06:40:32 AM;
       </description>
-      <pubDate>Mon, 21 Dec 2026 20:15:00 -03</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -91,7 +91,7 @@
         Min Barometer: 1003.8 mbar at 07:39:01 PM<br/>
         Max Barometer: 1011.6 mbar at 07:04:32 AM<br/>
         Max Wind: 16 knots from 262&#176; at 06:30:35 AM<br/>
-        Rain: 12.9 mm<br/>
+        Rain: 14.0 mm<br/>
         Max Rain Rate: 24.6 mm/h<br/>
         Min Wind Chill: 22.2&#176;C at 07:54:14 AM<br/>
         Max Wind Chill: 34.4&#176;C at 04:16:31 PM<br/>
@@ -107,7 +107,7 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Monthly summary as of 12/21/2026 08:15:00 PM</title>
+      <title>Monthly summary as of 12/21/2026 08:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 3.9&#176;C at 12/03/2026 05:28:31 AM;
@@ -117,7 +117,7 @@
         Min Barometer: 996.1 mbar at 12/09/2026 11:17:54 PM;
         Max Barometer: 1027.1 mbar at 12/03/2026 08:20:31 AM;
         Max Wind: 37 knots from 254&#176; at 12/10/2026 12:36:39 AM;
-        Rain: 75.2 mm;
+        Rain: 76.3 mm;
         Max Rain Rate: 82.2 mm/h;
         Min Wind Chill: 3.9&#176;C at 12/03/2026 05:28:31 AM;
         Max Wind Chill: 35.6&#176;C at 12/20/2026 02:00:24 PM;
@@ -130,7 +130,7 @@
         Min Inside Humidity: 28% at 12/03/2026 02:40:02 PM;
         Max Inside Humidity: 79% at 12/14/2026 04:23:33 AM;
       </description>
-      <pubDate>Mon, 21 Dec 2026 20:15:00 -03</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -143,7 +143,7 @@
         Min Barometer: 996.1 mbar at 12/09/2026 11:17:54 PM<br/>
         Max Barometer: 1027.1 mbar at 12/03/2026 08:20:31 AM<br/>
         Max Wind: 37 knots from 254&#176; at 12/10/2026 12:36:39 AM<br/>
-        Rain: 75.2 mm<br/>
+        Rain: 76.3 mm<br/>
         Max Rain Rate: 82.2 mm/h<br/>
         Min Wind Chill: 3.9&#176;C at 12/03/2026 05:28:31 AM<br/>
         Max Wind Chill: 35.6&#176;C at 12/20/2026 02:00:24 PM<br/>
@@ -159,7 +159,7 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Yearly summary as of 12/21/2026 08:15:00 PM</title>
+      <title>Yearly summary as of 12/21/2026 08:35:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: -5.0&#176;C at 07/03/2026 07:36:55 AM;
@@ -169,7 +169,7 @@
         Min Barometer: 992.3 mbar at 07/17/2026 07:19:49 AM;
         Max Barometer: 1038.3 mbar at 09/13/2026 01:25:31 AM;
         Max Wind: 38 knots from 255&#176; at 03/17/2026 12:55:35 PM;
-        Rain: 1003.7 mm;
+        Rain: 1004.8 mm;
         Max Rain Rate: 142.8 mm/h;
         Min Wind Chill: -7.4&#176;C at 07/03/2026 08:47:40 AM;
         Max Wind Chill: 37.8&#176;C at 11/30/2026 02:55:22 PM;
@@ -182,7 +182,7 @@
         Min Inside Humidity: 23% at 02/11/2026 04:46:15 PM;
         Max Inside Humidity: 91% at 07/31/2026 08:36:30 PM;
       </description>
-      <pubDate>Mon, 21 Dec 2026 20:15:00 -03</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:35:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -195,7 +195,7 @@
         Min Barometer: 992.3 mbar at 07/17/2026 07:19:49 AM<br/>
         Max Barometer: 1038.3 mbar at 09/13/2026 01:25:31 AM<br/>
         Max Wind: 38 knots from 255&#176; at 03/17/2026 12:55:35 PM<br/>
-        Rain: 1003.7 mm<br/>
+        Rain: 1004.8 mm<br/>
         Max Rain Rate: 142.8 mm/h<br/>
         Min Wind Chill: -7.4&#176;C at 07/03/2026 08:47:40 AM<br/>
         Max Wind Chill: 37.8&#176;C at 11/30/2026 02:55:22 PM<br/>
