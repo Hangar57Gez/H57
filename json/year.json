@@ -1,6 +1,6 @@
 {
     "belchertown_version": "1.3.1",
-    "generated_timestamp": "12/29/2026 01:35:43",
+    "generated_timestamp": "12/29/2026 01:55:28",
     "colors": "#7cb5ec, #b2df8a, #f7a35c, #8c6bb1, #dd3497, #e4d354, #268bd2, #f45b5b, #6a3d9a, #33a02c",
     "chartgroup_title": "This Year",
     "tooltip_date_format": "dddd LL",
@@ -2836,7 +2836,7 @@
                     ],
                     [
                         1798556400000.0,
-                        21.6
+                        21.4
                     ],
                     [
                         1798599600000.0,
@@ -4288,7 +4288,7 @@
                     ],
                     [
                         1798556400000.0,
-                        84.0
+                        88.0
                     ],
                     [
                         1798599600000.0,
