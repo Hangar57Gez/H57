@@ -10,61 +10,61 @@
     <link></link>
     <description>Current conditions, and daily, monthly, and yearly summaries</description>
     <language>"en"</language>
-    <pubDate>Fri, 01 Jan 2027 16:55:00 -03</pubDate>
+    <pubDate>Fri, 01 Jan 2027 17:15:00 -03</pubDate>
 
-    <lastBuildDate>Fri, 01 Jan 2027 16:55:00 -03</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:15:00 -03</lastBuildDate>
     <docs>http://blogs.law.harvard.edu/tech/rss</docs>
     <generator>weewx 5.2.0</generator>
     <ttl>5.0 minutes</ttl>
 
     <item>
-      <title>Weather Conditions at 01/01/2027 04:55:00 PM</title>
+      <title>Weather Conditions at 01/01/2027 05:15:00 PM</title>
       <link></link>
       <description>
-        Outside Temperature: 32.2&#176;C;
-        Inside Temperature: 32.5&#176;C;
-        Barometer: 1017.7 mbar;
-        Wind: 2 knots from 122&#176;;
+        Outside Temperature: 32.1&#176;C;
+        Inside Temperature: 32.9&#176;C;
+        Barometer: 1017.5 mbar;
+        Wind: 4 knots from 177&#176;;
         Rain: 0.0 mm;
         Rain Rate: 0.0 mm/h;
-        Wind Chill: 32.2&#176;C;
-        Heat Index: 30.7&#176;C;
-        Dew Point: 10.8&#176;C;
-        Outside Humidity: 27%;
-        Inside Humidity: 35%;
+        Wind Chill: 32.1&#176;C;
+        Heat Index: 30.8&#176;C;
+        Dew Point: 11.5&#176;C;
+        Outside Humidity: 28%;
+        Inside Humidity: 34%;
       </description>
-      <pubDate>Fri, 01 Jan 2027 16:55:00 -03</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:15:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
       <p>
-      Time: 01/01/2027 04:55:00 PM<br/>
-        Outside Temperature: 32.2&#176;C<br/>
-        Inside Temperature: 32.5&#176;C<br/>
-        Barometer: 1017.7 mbar<br/>
-        Wind: 2 knots from 122&#176;;
+      Time: 01/01/2027 05:15:00 PM<br/>
+        Outside Temperature: 32.1&#176;C<br/>
+        Inside Temperature: 32.9&#176;C<br/>
+        Barometer: 1017.5 mbar<br/>
+        Wind: 4 knots from 177&#176;;
         Rain: 0.0 mm<br/>
         Rain Rate: 0.0 mm/h<br/>
-        Wind Chill: 32.2&#176;C<br/>
-        Heat Index: 30.7&#176;C<br/>
-        Dew Point: 10.8&#176;C<br/>
-        Outside Humidity: 27%<br/>
-        Inside Humidity: 35%<br/>
+        Wind Chill: 32.1&#176;C<br/>
+        Heat Index: 30.8&#176;C<br/>
+        Dew Point: 11.5&#176;C<br/>
+        Outside Humidity: 28%<br/>
+        Inside Humidity: 34%<br/>
       </p>
       ]]></content:encoded>
     </item>
 
     <item>
-      <title>Daily summary as of 01/01/2027 04:55:00 PM</title>
+      <title>Daily summary as of 01/01/2027 05:15:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 10.9&#176;C at 05:18:03 AM;
         Max Outside Temperature: 34.2&#176;C at 03:15:05 PM;
         Min Inside Temperature: 17.0&#176;C at 06:04:32 AM;
-        Max Inside Temperature: 32.6&#176;C at 03:34:31 PM;
-        Min Barometer: 1017.5 mbar at 04:50:31 PM;
+        Max Inside Temperature: 33.0&#176;C at 05:12:46 PM;
+        Min Barometer: 1017.3 mbar at 05:04:57 PM;
         Max Barometer: 1022.9 mbar at 08:34:32 AM;
-        Max Wind: 9 knots from 355&#176; at 09:12:48 AM;
+        Max Wind: 11 knots from 222&#176; at 05:10:51 PM;
         Rain: 0.0 mm;
         Max Rain Rate: 0.0 mm/h;
         Min Wind Chill: 10.9&#176;C at 05:18:03 AM;
@@ -78,7 +78,7 @@
         Min Inside Humidity: 34% at 03:43:54 PM;
         Max Inside Humidity: 60% at 08:26:31 AM;
       </description>
-      <pubDate>Fri, 01 Jan 2027 16:55:00 -03</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:15:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -87,10 +87,10 @@
         Min Outside Temperature: 10.9&#176;C at 05:18:03 AM<br/>
         Max Outside Temperature: 34.2&#176;C at 03:15:05 PM<br/>
         Min Inside Temperature: 17.0&#176;C at 06:04:32 AM<br/>
-        Max Inside Temperature: 32.6&#176;C at 03:34:31 PM<br/>
-        Min Barometer: 1017.5 mbar at 04:50:31 PM<br/>
+        Max Inside Temperature: 33.0&#176;C at 05:12:46 PM<br/>
+        Min Barometer: 1017.3 mbar at 05:04:57 PM<br/>
         Max Barometer: 1022.9 mbar at 08:34:32 AM<br/>
-        Max Wind: 9 knots from 355&#176; at 09:12:48 AM<br/>
+        Max Wind: 11 knots from 222&#176; at 05:10:51 PM<br/>
         Rain: 0.0 mm<br/>
         Max Rain Rate: 0.0 mm/h<br/>
         Min Wind Chill: 10.9&#176;C at 05:18:03 AM<br/>
@@ -107,16 +107,16 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Monthly summary as of 01/01/2027 04:55:00 PM</title>
+      <title>Monthly summary as of 01/01/2027 05:15:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 10.9&#176;C at 01/01/2027 05:18:03 AM;
         Max Outside Temperature: 34.2&#176;C at 01/01/2027 03:15:05 PM;
         Min Inside Temperature: 17.0&#176;C at 01/01/2027 06:04:32 AM;
-        Max Inside Temperature: 32.6&#176;C at 01/01/2027 03:34:31 PM;
-        Min Barometer: 1017.5 mbar at 01/01/2027 04:50:31 PM;
+        Max Inside Temperature: 33.0&#176;C at 01/01/2027 05:12:46 PM;
+        Min Barometer: 1017.3 mbar at 01/01/2027 05:04:57 PM;
         Max Barometer: 1022.9 mbar at 01/01/2027 08:34:32 AM;
-        Max Wind: 9 knots from 355&#176; at 01/01/2027 09:12:48 AM;
+        Max Wind: 11 knots from 222&#176; at 01/01/2027 05:10:51 PM;
         Rain: 0.0 mm;
         Max Rain Rate: 0.0 mm/h;
         Min Wind Chill: 10.9&#176;C at 01/01/2027 05:18:03 AM;
@@ -130,7 +130,7 @@
         Min Inside Humidity: 34% at 01/01/2027 03:43:54 PM;
         Max Inside Humidity: 60% at 01/01/2027 08:26:31 AM;
       </description>
-      <pubDate>Fri, 01 Jan 2027 16:55:00 -03</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:15:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -139,10 +139,10 @@
         Min Outside Temperature: 10.9&#176;C at 01/01/2027 05:18:03 AM<br/>
         Max Outside Temperature: 34.2&#176;C at 01/01/2027 03:15:05 PM<br/>
         Min Inside Temperature: 17.0&#176;C at 01/01/2027 06:04:32 AM<br/>
-        Max Inside Temperature: 32.6&#176;C at 01/01/2027 03:34:31 PM<br/>
-        Min Barometer: 1017.5 mbar at 01/01/2027 04:50:31 PM<br/>
+        Max Inside Temperature: 33.0&#176;C at 01/01/2027 05:12:46 PM<br/>
+        Min Barometer: 1017.3 mbar at 01/01/2027 05:04:57 PM<br/>
         Max Barometer: 1022.9 mbar at 01/01/2027 08:34:32 AM<br/>
-        Max Wind: 9 knots from 355&#176; at 01/01/2027 09:12:48 AM<br/>
+        Max Wind: 11 knots from 222&#176; at 01/01/2027 05:10:51 PM<br/>
         Rain: 0.0 mm<br/>
         Max Rain Rate: 0.0 mm/h<br/>
         Min Wind Chill: 10.9&#176;C at 01/01/2027 05:18:03 AM<br/>
@@ -159,16 +159,16 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>Yearly summary as of 01/01/2027 04:55:00 PM</title>
+      <title>Yearly summary as of 01/01/2027 05:15:00 PM</title>
       <link></link>
       <description>
         Min Outside Temperature: 10.9&#176;C at 01/01/2027 05:18:03 AM;
         Max Outside Temperature: 34.2&#176;C at 01/01/2027 03:15:05 PM;
         Min Inside Temperature: 17.0&#176;C at 01/01/2027 06:04:32 AM;
-        Max Inside Temperature: 32.6&#176;C at 01/01/2027 03:34:31 PM;
-        Min Barometer: 1017.5 mbar at 01/01/2027 04:50:31 PM;
+        Max Inside Temperature: 33.0&#176;C at 01/01/2027 05:12:46 PM;
+        Min Barometer: 1017.3 mbar at 01/01/2027 05:04:57 PM;
         Max Barometer: 1022.9 mbar at 01/01/2027 08:34:32 AM;
-        Max Wind: 9 knots from 355&#176; at 01/01/2027 09:12:48 AM;
+        Max Wind: 11 knots from 222&#176; at 01/01/2027 05:10:51 PM;
         Rain: 0.0 mm;
         Max Rain Rate: 0.0 mm/h;
         Min Wind Chill: 10.9&#176;C at 01/01/2027 05:18:03 AM;
@@ -182,7 +182,7 @@
         Min Inside Humidity: 34% at 01/01/2027 03:43:54 PM;
         Max Inside Humidity: 60% at 01/01/2027 08:26:31 AM;
       </description>
-      <pubDate>Fri, 01 Jan 2027 16:55:00 -03</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:15:00 -03</pubDate>
       <geo:lat>-34.68247396567271</geo:lat>
       <geo:long>-59.033162742123125</geo:long>
       <content:encoded><![CDATA[
@@ -191,10 +191,10 @@
         Min Outside Temperature: 10.9&#176;C at 01/01/2027 05:18:03 AM<br/>
         Max Outside Temperature: 34.2&#176;C at 01/01/2027 03:15:05 PM<br/>
         Min Inside Temperature: 17.0&#176;C at 01/01/2027 06:04:32 AM<br/>
-        Max Inside Temperature: 32.6&#176;C at 01/01/2027 03:34:31 PM<br/>
-        Min Barometer: 1017.5 mbar at 01/01/2027 04:50:31 PM<br/>
+        Max Inside Temperature: 33.0&#176;C at 01/01/2027 05:12:46 PM<br/>
+        Min Barometer: 1017.3 mbar at 01/01/2027 05:04:57 PM<br/>
         Max Barometer: 1022.9 mbar at 01/01/2027 08:34:32 AM<br/>
-        Max Wind: 9 knots from 355&#176; at 01/01/2027 09:12:48 AM<br/>
+        Max Wind: 11 knots from 222&#176; at 01/01/2027 05:10:51 PM<br/>
         Rain: 0.0 mm<br/>
         Max Rain Rate: 0.0 mm/h<br/>
         Min Wind Chill: 10.9&#176;C at 01/01/2027 05:18:03 AM<br/>
