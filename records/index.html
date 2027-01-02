@@ -29,8 +29,8 @@
         <link rel='stylesheet' href='//stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css' type='text/css' media='all' />
         <link rel='stylesheet' href='//cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.9/css/weather-icons.min.css?ver=4.7.4' type='text/css' media='all' />
         <link rel='stylesheet' href='//stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css' type='text/css' media='all' />
-        <link rel='stylesheet' href='../style.css?ver=1798858532' type='text/css' media='all' id="belchertownStyle" />
-        <link rel='stylesheet' href='../belchertown-dark.min.css?ver=1798858532' type='text/css' media='all' id="belchertownStyle" />
+        <link rel='stylesheet' href='../style.css?ver=1798859738' type='text/css' media='all' id="belchertownStyle" />
+        <link rel='stylesheet' href='../belchertown-dark.min.css?ver=1798859738' type='text/css' media='all' id="belchertownStyle" />
 
         <link rel="manifest" href="../manifest.json" crossorigin="use-credentials">
         <link rel="apple-touch-icon" href="../images/station.png">
@@ -52,7 +52,7 @@
         <script type='text/javascript' src='//code.highcharts.com/10/modules/exporting.js'></script>
         <script type='text/javascript' src='//code.highcharts.com/10/modules/solid-gauge.js'></script>
         <script type='text/javascript' src='//stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js'></script>
-        <script type='text/javascript' src='../js/belchertown.js?1798858532'></script>
+        <script type='text/javascript' src='../js/belchertown.js?1798859738'></script>
         <script>
             // Set the session variables for the theme
             if ( sessionStorage.getItem('theme') === null ) {
@@ -126,10 +126,10 @@
             jQuery("#year-windchill-min-ts").text( tzAdjustedMoment(1798791483).format( "LLL" ) );
             jQuery("#at-windchill-min-ts").text( tzAdjustedMoment(1783079260).format( "LLL" ) );
             
-            jQuery("#year-outtemp-range-max-ts").text( tzAdjustedMoment(1798858532).format( "LL" ) );
+            jQuery("#year-outtemp-range-max-ts").text( tzAdjustedMoment(1798772400).format( "LL" ) );
             jQuery("#at-outtemp-range-max-ts").text( tzAdjustedMoment(1796266800).format( "LL" ) );
             
-            jQuery("#year-outtemp-range-min-ts").text( tzAdjustedMoment(1798858532).format( "LL" ) );
+            jQuery("#year-outtemp-range-min-ts").text( tzAdjustedMoment(1798772400).format( "LL" ) );
             jQuery("#at-outtemp-range-min-ts").text( tzAdjustedMoment(1763089200).format( "LL" ) );
             
             jQuery("#year-windGust-max-ts").text( tzAdjustedMoment(1798838665).format( "LLL" ) );
@@ -168,7 +168,7 @@
             jQuery("#year-uv-max-ts").text( tzAdjustedMoment(1798814907).format( "LLL" ) );
             jQuery("#at-uv-max-ts").text( tzAdjustedMoment(1708786801).format( "LLL" ) );
             
-            jQuery("#year-days-with-rainfall-ts").text( tzAdjustedMoment(1798772400).format( "LL" ) );
+            jQuery("#year-days-with-rainfall-ts").text( tzAdjustedMoment(1798858800).format( "LL" ) );
             // Take the number of days (15) - 1 and multiply by 86400 (seconds in a day) to get total seconds. Then subtract from the end epoch to give you the epoch "days ago"
             // Removed the year with ", YYYY, or "/YYYY" or ".YYYY" or "-YYYY"
             if (1713582000 > 0) {
@@ -179,7 +179,7 @@
                 jQuery("#at-days-with-rainfall-range-ts").text("---");
             }
 
-            jQuery("#year-days-without-rainfall-ts").text( tzAdjustedMoment(1798772400).format( "LL" ) );
+            jQuery("#year-days-without-rainfall-ts").text( tzAdjustedMoment(1798858800).format( "LL" ) );
             // Take the number of days (33) - 1 and multiply by 86400 (seconds in a day) to get total seconds. Then subtract from the end epoch to give you the epoch "days ago"
             // Removed the year with ", YYYY, or "/YYYY" or ".YYYY" or "-YYYY"
             if (1768359600 > 0) {
@@ -202,9 +202,9 @@
     <div class="row">
         <div class="col-sm-1 wx-stn-info-current-obs">
             <span class="obs-header-icon">
-                <img id="wxicon" src="../images/mostly-clear-night.png">
+                <img id="wxicon" src="../images/partly-cloudy-night.png">
             </span>
-            <span class="obs-header-outtemp">20.6 &#176;C</span>
+            <span class="obs-header-outtemp">20.0 &#176;C</span>
         </div>
         <div class="col-sm-5">
             <div class="wx-stn-name">
@@ -283,15 +283,15 @@
                             </tr>
                             <tr>
                                 <td>Mayor rango de temperatura diaria</td>
-                                <td class="leftborder">0.0  &#176;C</td>
-                                <td><span id="year-outtemp-range-max-ts"></span><br>(Min: 0.0  &#176;C - Max: 0.0  &#176;C )</td><!-- moment.js -->
+                                <td class="leftborder">23.3  &#176;C</td>
+                                <td><span id="year-outtemp-range-max-ts"></span><br>(Min: 10.9  &#176;C - Max: 34.2  &#176;C )</td><!-- moment.js -->
                                 <td class="leftborder">25.3  &#176;C</td>
                                 <td><span id="at-outtemp-range-max-ts"></span><br>(Min: 3.9  &#176;C - Max: 29.2  &#176;C )</td><!-- moment.js -->
                             </tr>
                             <tr>
                                 <td>Menor rango de temperatura diaria</td>
-                                <td class="leftborder">0.0  &#176;C</td>
-                                <td><span id="year-outtemp-range-min-ts"></span><br>(Min: 0.0  &#176;C - Max: 0.0  &#176;C )</td><!-- moment.js -->
+                                <td class="leftborder">23.3  &#176;C</td>
+                                <td><span id="year-outtemp-range-min-ts"></span><br>(Min: 10.9  &#176;C - Max: 34.2  &#176;C )</td><!-- moment.js -->
                                 <td class="leftborder">0  &#176;C</td>
                                 <td><span id="at-outtemp-range-min-ts"></span><br>(Min: 13.9  &#176;C - Max: 13.9  &#176;C )</td><!-- moment.js -->
                             </tr>
@@ -313,7 +313,7 @@
                             </tr>
                             <tr>
                                 <td>Mayor recorrido diario del viento</td>
-                                <td class="leftborder">69.12 km</td>
+                                <td class="leftborder">69.54 km</td>
                                 <td id="year-windrun-max-ts"></td><!-- moment.js -->
                                 <td class="leftborder">477.93 km</td>
                                 <td id="at-windrun-max-ts"></td><!-- moment.js -->
@@ -363,7 +363,7 @@
                             </tr>
                             <tr>
                                 <td>d&#237;as consecutivos sin lluvia</td>
-                                <td class="leftborder">1 D&#237;as</td>
+                                <td class="leftborder">2 D&#237;as</td>
                                 <td>hasta <span id="year-days-without-rainfall-ts"></span></td><!-- moment.js -->
                                 <td class="leftborder">33 D&#237;as</td>
                                 <td id="at-days-without-rainfall-range-ts"></td><!-- moment.js -->
@@ -485,7 +485,7 @@
 		<script type='text/javascript' src='../js/responsive-menu.js'></script>
 		
 		<!-- Belchertown Skin Version: 1.3.1 -->
-        <!-- Page Generated: 01/01/2027 11:55:00 PM -->
+        <!-- Page Generated: 01/02/2027 12:15:00 AM -->
 
     </body>
 </html>
